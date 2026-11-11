@@ -65,7 +65,3 @@ python src/compare_event_routes.py --unet-run experiments/<u_net run folder>
 | Fine-tuning vs training from scratch (leave-one-session-out) | `sens-motion/src/finetune_unet.py` |
 | SENS-only training, per-half analysis and time-shift diagnostic | `sens-motion/src/train_unet.py` |
 | Event detection routes on SENS | `sens-motion/src/sens_event_routes.py` |
-
-## Other folders
-
-`archive/` holds the BiLSTM structured-prediction approach (Robberechts et al.) that the thesis tried before the per-sample event detector. It is kept for reference, is not part of the final pipeline and imports paths from its original place under `src/`, so it does not run as-is.
