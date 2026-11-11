@@ -1,0 +1,44 @@
+# Training configuration
+model:
+  type: "unet"
+  parameters:
+    kernel_size: 5 # (3, 5, 7)
+dataset:
+  parameters:
+    sample_rate: 12.5  # in Hz (12.5, 25, 50)
+    window_size: 256 # in samples
+    step_size: 128 # in samples
+training:
+  epochs: 20 # (10, 20, 30, 50)
+  batch_size: 64 # (16, 32, 64, 128)
+  learning_rate: 0.001 # (1.0e-2, 1.0e-3, 1.0e-4, 1.0e-5)
+
+study_metadata:
+  # All potential participants
+  all_participants: ["id01", "id02", "id03", "id04", "id05", "id07", "id08",  
+                     "id10", "id12", "id13", "id14", "id15", "id16", "id17", "id18",
+                     "id19", "id22", "id23", "id24", "id25"]
+
+  # Walking conditions
+  courses: ["courseA", "courseB", "courseC"]
+
+features:
+  input_features: ["sensorFreeAcceleration_RightForeArm_x", "sensorFreeAcceleration_RightForeArm_y", "sensorFreeAcceleration_RightForeArm_z"]
+  output_features: ["sensorFreeAcceleration_RightLowerLeg_x", "sensorFreeAcceleration_RightLowerLeg_y", "sensorFreeAcceleration_RightLowerLeg_z"]
+  # input_features: ["sensorFreeAcceleration_RightLowerLeg_x", "sensorFreeAcceleration_RightLowerLeg_y", "sensorFreeAcceleration_RightLowerLeg_z",
+  #                   "sensorFreeAcceleration_RightLowerLeg_magnitude",
+  #                   "sensorFreeAcceleration_RightLowerLeg_jerk",
+  #                   "sensorFreeAcceleration_RightLowerLeg_z_jerk",
+  #                   "sensorFreeAcceleration_RightLowerLeg_x_jerk",
+  #                   "sensorFreeAcceleration_RightLowerLeg_y_jerk",
+  #                   "sensorFreeAcceleration_RightLowerLeg_magnitude_jerk",
+  #                   "sensorFreeAcceleration_RightLowerLeg_roll",
+  #                   "sensorFreeAcceleration_RightLowerLeg_pitch"]
+
+  # output_features: ["insoles_RightFoot_is_step", "insoles_RightFoot_is_lifted"]
+
+# preprocessing:
+#   bandpass_filter:
+#     # lowcut: 0.8 # in Hz
+#     highcut: 20 # in Hz
+#     order: 3

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS / editors
+.DS_Store
+.vscode/
+
+# Data: NEWBEE must be downloaded from its source, SENS recordings are private
+data/
+sens-motion/data/
+sens-motion/exports/
+*.csv
+*.bin
+
+# Generated outputs
+experiments/
+logs/
+models/
+plots/
+sens-motion/models/
+sens-motion/plots/
+sens-motion/test_plots/
+sens-motion/test_results/
+sens-motion/train_plots/
+sens-motion/logs/
+*.h5
+*.keras
+*.pdf
+*.png
+*.svg
