@@ -2,6 +2,8 @@
 
 Code for the diploma thesis *Μετάφραση αδρανειακών σημάτων από τον πήχη στη γάμπα με βαθιά μάθηση για την ανάλυση βαδίσματος σε ελεύθερες συνθήκες* (Translating inertial signals from the forearm to the shank with deep learning for free-living gait analysis), Vasileios Aitsidis, School of Electrical and Computer Engineering, Aristotle University of Thessaloniki, 2026. Supervisor: Prof. Anastasios Delopoulos.
 
+The thesis is available on IKEE, the institutional repository of AUTH: <https://ikee.lib.auth.gr/record/377790/?ln=el>
+
 A 1D U-Net translates tri-axial forearm acceleration into shank acceleration. The translated signal is evaluated directly and through a downstream gait event detector (initial contact and toe off). Everything runs at 12.5 Hz.
 
 ## Data
